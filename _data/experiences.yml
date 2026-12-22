@@ -9,6 +9,15 @@
 #   logo:        image filename under assets/img/ (optional, e.g. nec.png)
 #   description: bullet points (optional, 0–3 recommended)
 
+- position: Incoming Research Intern
+  institution: Veeda AI
+  location: Remote
+  year: Spring 2027
+  url: https://www.veeda.ai/
+  logo: veeda.png
+  description:
+    - I will study multimodal world models for physical simulation as part of Veeda’s work on Physical AI.
+
 - position: Research Intern
   institution: United Imaging Intelligence, America
   location: Boston, MA

@@ -25,9 +25,11 @@ latest_posts:
 
 I am a Ph.D. candidate in Computer Science at Rutgers University, advised by Distinguished Professor Dimitris N. Metaxas. Previously, I received my M.S. in Applied Statistics and B.S. in Mathematics from the University of Science and Technology of China (USTC).
 
-My research focuses on **vision-language model (VLM) post-training** and **multimodal agents**. I develop datasets and training methods for structured visual reasoning, teaching VLMs to reconstruct graphs from complex diagrams. I also study how agents can improve their own skills by checking the results of tool calls, learning from failures, and applying those lessons to new tasks.
+My research focuses on **vision-language model (VLM) post-training** and **multimodal agents**. I develop datasets and training methods that help VLMs reconstruct graphs from complex diagrams. I also study how agents verify the results of tool calls and use feedback to refine skills across tasks. In **medical imaging**, I have developed models that link anatomical descriptions to regions in cardiac MRI scans and segment organs in 2D images and 3D volumes.
 
-I am currently a research intern at NEC Laboratories America, where I work on large multimodal models and multi-agent systems for structured reasoning and complex information extraction. **I am actively seeking Fall 2026 / Summer 2027 internships and 2027 full-time opportunities in computer vision, medical imaging, and large language / multimodal models.**
+I am currently a research intern at NEC Laboratories America, where I work on multimodal reasoning and information extraction.
+
+I am seeking **Summer 2027 research internships** and **full-time research roles starting in 2027** in VLM post-training, AI agents, physical AI, and medical imaging.
 
 ## experience
 
