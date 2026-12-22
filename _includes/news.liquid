@@ -2,9 +2,13 @@
   {% if site.news != blank %}
     {% assign news_size = site.news | size %}
     <div
-      class="table-responsive"
       {% if include.limit and page.announcements.scrollable and news_size > 3 %}
-        style="max-height: 60vw"
+        class="table-responsive news-window"
+        role="region"
+        aria-label="News"
+        tabindex="0"
+      {% else %}
+        class="table-responsive"
       {% endif %}
     >
       <table class="table table-sm table-borderless">

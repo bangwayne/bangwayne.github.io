@@ -260,6 +260,18 @@ ul.task-list input[type="checkbox"] {
   position: relative;
 }
 
+// Homepage news archive
+.news-window {
+  height: 15rem;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  scrollbar-color: var(--global-text-color-light) var(--global-divider-color);
+
+  .table {
+    margin-bottom: 0;
+  }
+}
+
 // Homepage experience timeline
 #experience {
   clear: both;
