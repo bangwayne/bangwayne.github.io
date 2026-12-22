@@ -261,6 +261,11 @@ ul.task-list input[type="checkbox"] {
 }
 
 // Homepage experience timeline
+#experience {
+  clear: both;
+  padding-top: 0.5rem;
+}
+
 .experiences {
   margin-top: 1.5rem;
   margin-bottom: 1rem;
@@ -373,6 +378,13 @@ ul.task-list input[type="checkbox"] {
     gap: 0.25rem;
   }
   .experiences .exp-year {
+    flex-basis: auto;
+  }
+  .experiences .exp-year,
+  .experiences .exp-body {
     padding-left: 1.75rem;
+  }
+  .experiences .exp-logo {
+    max-width: 34%;
   }
 }

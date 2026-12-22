@@ -27,8 +27,6 @@ I am a Ph.D. candidate in Computer Science at Rutgers University, advised by Dis
 
 My research focuses on **vision-language model (VLM) post-training** and **multimodal agents**. I develop datasets and training methods that help VLMs reconstruct graphs from complex diagrams. I study how agents verify the results of tool calls and use feedback to refine skills across tasks. I also develop multimodal models for medical image understanding and segmentation.
 
-I am currently a research intern at NEC Laboratories America, where I work on multimodal reasoning and information extraction.
-
 I am seeking **Summer 2027 research internships** and **full-time research roles starting in 2027** in VLM post-training, AI agents, physical AI, and medical imaging.
 
 ## experience
