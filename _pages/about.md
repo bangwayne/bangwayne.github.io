@@ -25,7 +25,7 @@ latest_posts:
 
 I am a Ph.D. candidate in Computer Science at Rutgers University, advised by Distinguished Professor Dimitris N. Metaxas. Previously, I received my M.S. in Applied Statistics and B.S. in Mathematics from the University of Science and Technology of China (USTC).
 
-My research focuses on **vision-language model (VLM) post-training** and **recursive self-improvement (RSI)** in LLM and multimodal agents. I build large-scale datasets and train VLMs to reconstruct graphs from complex diagrams by identifying nodes and predicting their connections. I study how agents verify sequences of actions against tool outputs and use this execution-grounded feedback to acquire and refine reusable skills. I have also developed medical foundation models for vision-language understanding and universal segmentation.
+My research focuses on **vision-language model (VLM) post-training** and **recursive self-improvement (RSI)** in LLM and multimodal agents. I build large-scale datasets and develop training methods to improve visual understanding and structured reasoning in VLMs. I study how agents verify sequences of actions against tool outputs and use this execution-grounded feedback to acquire and refine reusable skills. I have also developed medical foundation models for vision-language understanding and universal segmentation.
 
 I am seeking **Summer 2027 research internships** and **full-time research roles starting in 2027** in VLM post-training, AI agents, physical AI, and medical imaging.
 
