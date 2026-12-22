@@ -13,4 +13,4 @@ description: My education, research experience, and publications.
   <a class="btn btn-outline-primary mb-2" href="{{ page.cv_pdf | relative_url }}" download="Bangwei_Guo_CV.pdf">Download PDF</a>
 </p>
 
-Last updated: October 29, 2026.
+Last updated: December 22, 2026.
