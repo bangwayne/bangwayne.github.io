@@ -415,7 +415,7 @@ ninja.data = [{
           section: "News",},{id: "news-two-of-our-papers-knossos-and-ariadne-and-evidence-over-plans-have-been-accepted-to-iclr-2027-congratulations-to-all-collaborators-sparkles",
           title: '🎉 Two of our papers, Knossos and Ariadne and Evidence Over Plans, have...',
           description: "",
-          section: "News",},{id: "news-we-evaluated-gpt-6-3-astra-on-four-medical-imaging-tasks-across-19-public-datasets-and-a-clinical-cohort-comparing-it-with-specialized-models",
+          section: "News",},{id: "news-we-evaluated-gpt-6-3-astra-on-four-medical-imaging-tasks-across-19-public-datasets-and-a-clinical-cohort-comparing-it-with-specialized-models-project-page",
           title: '🔬 We evaluated GPT-6.3 Astra on four medical imaging tasks across 19 public...',
           description: "",
           section: "News",},{id: "news-i-ll-join-veeda-ai-as-a-research-intern-in-spring-2027-to-work-on-multimodal-world-models-for-physical-simulation",
